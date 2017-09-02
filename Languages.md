@@ -21,7 +21,7 @@ Following translations are availiable withing distribution archive for the most 
 + **Hellenic** (Greek) - by Giorgos Kostopoulos
 + **Serbian** (cyril) - by Bojan Popovic
 + **Slovak** - by cek-cek; Tono; Robo Repka
-+ **Brazilian Portuguese **- by Milton; FiReHaWkZ
++ **Brazilian Portuguese** - by Milton; FiReHaWkZ
 + **Czech** - by Muuu Welky Wezir
 
 ## Several versions of language file
