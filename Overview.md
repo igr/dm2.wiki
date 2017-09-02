@@ -1,5 +1,3 @@
-# DM2 :: Overview
-
 DM2 provides Windows enhancements that help in every-day work. This overview is a good starting point and a DM2 introduction since it covers the basics of all functionalities. Don't forget that all described DM2 functions are very configurable and may be set to match user personal needs.
 
 The following features are available:
@@ -13,13 +11,16 @@ The following features are available:
 + Open/Save dialog favorites & recent
 
 ## Minimize to floating icon®
-This is a unique functionality that minimizes (i.e. switches) window to so-called "floating icon". Floating icons are small floating semi-transparent draggable rectangles (icons) that represents minimized windows. When a window is minimized to a floating icon, it doesn't appear in either tray nor the task bar. Users usually finds floating icons very useful and suitable for all kind of situations.
 
-    Usage: right click on		minimizes window to floating icon:
+This is a unique functionality that minimizes (i.e. switches) window to so-called "floating icon". Floating icons are small floating semi-transparent draggable rectangles (icons) that represents minimized windows. When a window is minimized to a floating icon, it doesn't appear in either tray either the task bar. Users usually find floating icons very useful and suitable for all kind of situations.
+
+    Usage: right click on ![](https://github.com/igr/dm2/gfx/float1.png) minimizes window to floating icon: ![](https://github.com/igr/dm2/gfx/float2.png)
 
 Note that even if windows maximize button is disabled (grayed), right click functionality still works. Once when a window is minimized to floating icons, it can be freely dragged around. Floating icons are usually semi-transparent with some background color, and always on the top, above all other windows. Any of these options (and some more) may be modified, either for default or program-specific behavior.
 
 Left double-click on floating icon restores the window to its previous state. Right click pops up a menu where a user can set few options just for that specific floating icon, leaving default settings unchanged:
+
+![](https://github.com/igr/dm2/gfx/float3.png)
 
 As seen on above image, floating icon right-click menu provides few self-explanatory options for quick floating icon manipulation. This right-click menu may also contain a screenshot of the minimized window, for easier visual recognition.
 
