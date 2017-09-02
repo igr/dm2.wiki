@@ -74,7 +74,7 @@ As seen in the above image, a user may alternatively minimize a window both to f
 
 ## Opacity and On-top flag
 
-As it is described above, DM2 can set the opacity level of any visible window. This can be done by choosing the DM2 system menu option `Opacity`. Alternatively, user may turn on the special shortcut in DM2 options for setting the window's opacity interactively, just by right clicking the window's minimize/maximize/close buttons and holding one of the CTRL, ALT or SHIFT keys.
+As it is described above, DM2 can set the opacity level of any visible window. This can be done by choosing the DM2 system menu option `Opacity`. Alternatively, user may turn on the special shortcut in DM2 options for setting the window's opacity interactively, just by right clicking the window's minimize/maximize/close buttons and holding one of the `CTRL`, `ALT` or `SHIFT` keys.
 
 Similarly, On-top flag can be switched by choosing the DM2 system menu option 'Always on top'. When a window is 'on-top' it remains in the front even when it is not active and when it lost it focus.
 
@@ -94,6 +94,6 @@ Favorites menu contains several sections:
 + program specific (optional) - set of favorites defined for the specific application only.
 + `Recent` - set of most recently used files and folders
 
-When specifying favorite items, user usually will choose the absolute path to desired file or folder. Moreover, simple environment macros may be used, too: just put environment variable name between `%` characters! For example, the following path: %windir%/Fonts will points to the 'Fonts' folder under Windows installation folder, since `windir` is the name of system environment variable. Environment macros might be useful, for example, when DM2 is used in several configurations or just to specify favorite files and folder without absolute paths.
+When specifying favorite items, user usually will choose the absolute path to desired file or folder. Moreover, simple environment macros may be used, too: just put environment variable name between `%` characters! For example, the following path: `%windir%/Fonts` will points to the `Fonts` folder under Windows installation folder, since `windir` is the name of system environment variable. Environment macros might be useful, for example, when DM2 is used in several configurations or just to specify favorite files and folder without absolute paths.
 
 Favorites are organized in the hierarchy menus. And they really save time:)
