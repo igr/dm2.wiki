@@ -8,7 +8,7 @@ Following translations are availiable withing distribution archive for the most 
 
 + **English** - by weird
 + **Chinese** - by flyfancy
-+ **Traditional Chinese (Taiwan) **- by Nelson; rexx
++ **Traditional Chinese (Taiwan)** - by Nelson; rexx
 + **Spanish** - by Jose Luis Cebrián Márquez; Leandro Ardissone; Leonardo Pérez Borges
 + **German** - by Arno Krumpholz; Kai
 + **Japanese** - by 1
@@ -26,10 +26,9 @@ Following translations are availiable withing distribution archive for the most 
 
 ## Several versions of language file
 
-Sometimes more then one user sent translation for a language. Since we are not able to determine which translation is better and more functional, we will include all received translations. Alternate versions are marked with 'alt' keyword. Sorry for inconveniencies.
+Sometimes more than one user sent translation for a language. Since we are not able to determine which translation is better and more functional, we will include all received translations. Alternate versions are marked with 'alt' keyword. Sorry for inconveniences.
 
-none :)))
-
+## Contribute!
 
 Please feel free to contribute with a translation for your language!
 
