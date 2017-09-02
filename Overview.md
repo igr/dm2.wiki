@@ -30,17 +30,17 @@ As seen on above image, floating icon right-click menu provides few self-explana
 
 Right mouse click on windows minimizes button minimizes a window to tray.
 
-    Usage: right click on		minimizes window to tray:
+**Usage**: right click on [[https://github.com/igr/dm2/blob/master/gfx/tray1.png]] minimizes the window to tray: [[https://github.com/igr/dm2/blob/master/gfx/tray2.png]]
 
 Left click on tray icon restores a window to its previous state, right click pops up very simple menu, similar to floating icon right-click menu (including the window's screenshot).
 
-> Important note! Due to Windows OS bug, the minimize button of a window doesn't recognize mouse right click on its whole area. Instead, just approximately the right half (the green area) of minimize button will accept mouse right click event, while left half (the red area) of minimize button will ignore right clicks and system will behave as a user has right clicked on window's caption bar (title bar).
+> Important note! Due to Windows OS bug, the minimize button of a window doesn't recognize mouse right click on its whole area. Instead, just approximately the right half (the green area) of minimize button will accept mouse right click event, while left half (the red area) of minimize button will ignore right clicks and system will behave as a user has right clicked on window's caption bar (title bar). [[https://github.com/igr/dm2/blob/master/gfx/tray3.png]]
 
 ## Hide window
 
 Right mouse click on window's close button totally hides a window.
 
-    Usage: right click on		hides window.
+**Usage**: right click on [[https://github.com/igr/dm2/blob/master/gfx/hide1.png]] hides window.
 
 Windows hidden by DM2 may be found in the Windows manager. Windows manager lists all windows that are minimized or hidden by DM2 and allows user to restore one or all of them.
 
@@ -50,18 +50,23 @@ The behavior of right clicking on any of three standard windows buttons (minimiz
 
 Align pop up graphical menu allows a user to simply align current window to screen edges or corners:
 
-Resize pop up menu is also self-explanatory. Windows size may be changed to one of the preset sizes in pixels, as well in a percentage of current screen size. Moreover, an user may also specify different windows size in pixel or percents:
+[[https://github.com/igr/dm2/blob/master/gfx/align.png]]
+
+Resize pop up menu is also self-explanatory. Windows size may be changed to one of the preset sizes in pixels, as well in a percentage of current screen size. Moreover, a user may also specify different windows size in pixel or percents:
+
+[[https://github.com/igr/dm2/blob/master/gfx/resize.png]]
 
 ## Enhanced system menu
 
 System menu (sometimes referred as a caption or title menu) is the pull-down menu, activated by clicking the icon at the left of a window's caption bar (title bar), that allows users to restore, move, size, minimize, or maximize the window. Besides window manipulation, a user may specify a priority of a process to which window belongs to! DM2 adds few more menu items to default system menu:
 
+[[https://github.com/igr/dm2/blob/master/gfx/sys1.png]] [[https://github.com/igr/dm2/blob/master/gfx/sys2.png]]
 
 DM2 system menu options are self-explanatory. Let's recapitulate how Windows user can pop up a system menu:
 
-+ by left click on the icon at the left of a windows caption bar (title bar),
-+ by right click on window's caption bar (title bar),
-+ by pressing ALT + SPACE hot-key combination.
+1. by left click on the icon at the left of a windows caption bar (title bar),
+2. by right click on window's caption bar (title bar),
+3. by pressing `ALT` + `SPACE` hot-key combination.
 
 As seen in the above image, a user may alternatively minimize a window both to floating icon and to tray only by using system menu.
 
@@ -80,6 +85,8 @@ As described above, DM2 can set the priority of a process to which window belong
 ## Open/Save dialog favorites & recent
 
 DM2 inserts an extra button in all default Windows Open/Save dialogs. When clicked, this button shows a pop-up menu with user-defined favorite folders and files. Additionally, the menu contains a special submenu (`Recent`) with latest of previously used files and folders. By selecting one of the available menu items, a user may navigate very fast and easily between favorite folders. This significantly saves time while opening and saving files, since it frees the user from boring and time wasting browsing!
+
+[[https://github.com/igr/dm2/blob/master/gfx/osd1.png]]
 
 Favorites menu contains several sections:
 + default - set of favorites available common for all applications,
