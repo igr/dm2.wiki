@@ -34,7 +34,8 @@ Right mouse click on windows minimizes button minimizes a window to tray.
 
 Left click on tray icon restores a window to its previous state, right click pops up very simple menu, similar to floating icon right-click menu (including the window's screenshot).
 
-> Important note! Due to Windows OS bug, the minimize button of a window doesn't recognize mouse right click on its whole area. Instead, just approximately the right half (the green area) of minimize button will accept mouse right click event, while left half (the red area) of minimize button will ignore right clicks and system will behave as a user has right clicked on window's caption bar (title bar). [[https://github.com/igr/dm2/blob/master/gfx/tray3.png]]
+> Important note! Due to Windows OS bug, the minimize button of a window doesn't recognize mouse right click on its whole area. Instead, just approximately the right half (the green area) of minimize button will accept mouse right click event, while left half (the red area) of minimize button will ignore right clicks and system will behave as a user has right clicked on window's caption bar (title bar).
+[[https://github.com/igr/dm2/blob/master/gfx/tray3.png]]
 
 ## Hide window
 
